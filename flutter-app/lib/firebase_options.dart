@@ -50,7 +50,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAKHa6Rc8p4WXipXIS6DnzH1xUijSskpvQ',
+    apiKey: 'YOUR_API',
     appId: '1:273832247277:web:c9b5f29e495b4ad1f471e4',
     messagingSenderId: '273832247277',
     projectId: 'motorpredictivemaintenan-3226f',
@@ -60,7 +60,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCEzk7ZUuUruy8tsqVb4XscYVLMWHWKAXA',
+    apiKey: 'YOUR_API',
     appId: '1:273832247277:android:9d37ada30fac2643f471e4',
     messagingSenderId: '273832247277',
     projectId: 'motorpredictivemaintenan-3226f',
