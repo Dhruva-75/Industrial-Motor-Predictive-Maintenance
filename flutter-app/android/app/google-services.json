@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "273832247277",
+    "firebase_url": "https://motorpredictivemaintenan-3226f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "motorpredictivemaintenan-3226f",
+    "storage_bucket": "motorpredictivemaintenan-3226f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273832247277:android:9d37ada30fac2643f471e4",
+        "android_client_info": {
+          "package_name": "com.example.motor_monitoring_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEzk7ZUuUruy8tsqVb4XscYVLMWHWKAXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
